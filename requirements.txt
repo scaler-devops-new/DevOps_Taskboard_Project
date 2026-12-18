@@ -1,0 +1,6 @@
+# DevOps Task Board
+# Runtime dependencies for the service, plus the test tool.
+# Swap these for whatever the app actually needs.
+requests==2.32.3
+python-dotenv==1.0.1
+pytest==7.4.4
